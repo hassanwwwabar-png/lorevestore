@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوريڤ | المتجر</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="shop-page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">loreve</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="shop.html" class="active">المتجر</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+ <link href="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.1/dist/simple-lightbox.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.1/dist/simple-lightbox.min.js"></script>
+
+
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner">
+    <h1>منتجاتنا</h1>
+    <p>اكتشف أجمل الجلابيات، القفاطين، والتكشيطات المغربية.</p>
+  </section>
+
+  <!-- SHOP FILTERS -->
+  <div class="shop-filters">
+    <button onclick="filterProducts('all')">الكل</button>
+    <button onclick="filterProducts('jellaba')">جلابيات</button>
+    <button onclick="filterProducts('caftan')">قفاطين</button>
+    <button onclick="filterProducts('takchita')">تكشيطات</button>
+  </div>
+
+  <!-- SHOP GRID -->
+  <section class="shop-grid">
+
+    <div class="product" data-category="jellaba">
+ <a href="images/WhatsApp Image 2025-11-07 at 15.46.09.jpeg" class="product-gallery" data-lightbox="product1">
+
+  
+      <img src="images/WhatsApp Image 2025-11-07 at 15.46.09.jpeg" alt="جلابا مكارمي">
+ </a>
+      <h3>جلابا مكارمي</h3>
+      <p>649 درهم</p>
+      <button class="buy-btn" onclick="buyNow('جلابا مكارمي','649 درهم','https://yourwebsite.com/img/product10.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="jellaba">
+      <a href="images/WhatsApp Image 2025-11-07 at 15.46.09 (1).jpeg" class="product-gallery" data-lightbox="product1">
+      <img src="images/WhatsApp Image 2025-11-07 at 15.46.09 (1).jpeg" alt="جلابا كلاسيك">
+       </a>
+      
+      <h3>جلابا كلاسيك</h3>
+      <p>648 درهم</p>
+      <button class="buy-btn" onclick="buyNow('جلابا كلاسيك','649 درهم','https://yourwebsite.com/img/jellaba1.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="jellaba">
+            <a href="images/WhatsApp Image 2025-11-07 at 15.46.07.jpeg" class="product-gallery" data-lightbox="product1">
+      <img src="images/WhatsApp Image 2025-11-07 at 15.46.07.jpeg" alt="جلابا كلاسيك">
+      </a>
+      <h3>جلابا كلاسيك</h3>
+      <p>649 درهم</p>
+      <button class="buy-btn" onclick="buyNow('جلابا كلاسيك','649 درهم','https://yourwebsite.com/img/caftan1.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="jellaba">
+       <a href="images/WhatsApp Image 2025-11-07 at 15.46.06.jpeg" class="product-gallery" data-lightbox="product1">
+
+      <img src="images/WhatsApp Image 2025-11-07 at 15.46.06.jpeg" alt="تكشيطة فاخرة">
+     </a>
+      <h3>جلابا كلاسيك</h3>
+      <p>649 درهم</p>
+      <button class="buy-btn" onclick="buyNow('تكشيطة فاخرة','649 درهم','https://yourwebsite.com/img/takchita1.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="jellaba">
+      <a href="images/WhatsApp Image 2025-11-07 at 15.45.44.jpeg" class="product-gallery" data-lightbox="product1">
+
+      <img src="images/WhatsApp Image 2025-11-07 at 15.45.44.jpeg" alt="جلابا حديثة">
+      </a>
+      <h3>جلابا 2 Pyass</h3>
+      <p>1000 درهم</p>
+      <button class="buy-btn" onclick="buyNow('جلابا حديثة','1000 درهم','https://yourwebsite.com/img/jellaba2.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="caftan">
+      <a href="images/WhatsApp Image 2025-11-07 at 15.45.38.jpeg" class="product-gallery" data-lightbox="product1">
+
+      <img src="images/WhatsApp Image 2025-11-07 at 15.45.38.jpeg" alt="قفطان سفيفة">
+      </a>
+      <h3>قفطان سفيفة</h3>
+      <p>799 درهم</p>
+      <button class="buy-btn" onclick="buyNow('قفطان سفيفة','799 درهم','https://yourwebsite.com/img/caftan2.jpg')">اشتري الآن</button>
+    </div>
+
+    <div class="product" data-category="caftan">
+      <a href="images/WhatsApp Image 2025-11-07 at 15.45.29.jpeg" class="product-gallery" data-lightbox="product1">
+      <img src="images/WhatsApp Image 2025-11-07 at 15.45.29.jpeg" alt="قفطان مع الحزام">
+      </a>
+      <h3>قفطان + الحزام</h3>
+      <p>799 درهم</p>
+      <button class="buy-btn" onclick="buyNow('قفطان مع الحزام','799 درهم','https://yourwebsite.com/img/takchita2.jpg')">اشتري الآن</button>
+    </div>
+
+ 
+
+<div class="product" data-category="jellaba">
+      <a href="images/WhatsApp Image 2025-11-07 at 15.45.28.jpeg" class="product-gallery" data-lightbox="product1">
+
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.28.jpeg" alt="جلابا أنيقة">
+      </a>
+  <h3>جلابا كلاسيك</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('جلابا أنيقة','649 درهم','https://yourwebsite.com/img/jellaba3.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.28 (1).jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.28 (1).jpeg" alt="قفطان فاخر">
+  </a>
+  <h3>جلابا كلاسيك</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('قفطان فاخر','649 درهم','https://yourwebsite.com/img/caftan3.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+   <a href="images/WhatsApp Image 2025-11-07 at 15.45.27.jpeg" class="product-gallery" data-lightbox="product1">
+  
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.27.jpeg" alt="تكشيطة أنيقة">
+   </a>
+  <h3>جلابا كلاسيك</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('تكشيطة أنيقة','649 درهم','https://yourwebsite.com/img/takchita3.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.20.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.20.jpeg" alt="جلابا بريميوم">
+  </a>
+  <h3>جلابا راندا</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('جلابا بريميوم','649 درهم','https://yourwebsite.com/img/jellaba4.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.20 (1).jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.20 (1).jpeg" alt="قفطان كلاسيك">
+  </a>
+  <h3>جلابا كلاسيك</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('قفطان كلاسيك','649 درهم','https://yourwebsite.com/img/caftan4.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.19.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.19.jpeg" alt="تكشيطة ملكية">
+  </a>
+  <h3>جلابا كلاسيك</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('تكشيطة ملكية','649 درهم','https://yourwebsite.com/img/takchita4.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  
+   <a href="images/WhatsApp Image 2025-11-07 at 15.45.04.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.04.jpeg" alt="جلابا ديلوكس">
+   </a>
+  <h3>جلابا ديلوكس</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('جلابا ديلوكس','649 درهم','https://yourwebsite.com/img/jellaba5.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.03.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.03.jpeg" alt="قفطان بريميوم">
+  </a>
+  <h3>جلابا راندا</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('قفطان بريميوم','649 درهم','https://yourwebsite.com/img/caftan5.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.03 (1).jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.03 (1).jpeg" alt="تكشيطة ديلوكس">
+  </a>
+  <h3>جلابا ديلوكس</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('تكشيطة ديلوكس','649 درهم','https://yourwebsite.com/img/takchita5.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.45.02 (1).jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.45.02 (1).jpeg" alt="جلابا ملكية">
+  </a>
+  <h3>جلابا ملكية</h3>
+  <p>649 درهم</p>
+  <button class="buy-btn" onclick="buyNow('جلابا ملكية','649 درهم','https://yourwebsite.com/img/jellaba6.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+   <a href="images/WhatsApp Image 2025-11-07 at 15.44.58.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.44.58.jpeg" alt="قفطان أنيق">
+   </a>
+  <h3>جلابا 2 قطع</h3>
+  <p>849 درهم</p>
+  <button class="buy-btn" onclick="buyNow('قفطان أنيق','849 درهم','https://yourwebsite.com/img/caftan6.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="jellaba">
+  <a href="images/WhatsApp Image 2025-11-07 at 15.44.57.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/WhatsApp Image 2025-11-07 at 15.44.57.jpeg" alt="تكشيطة بريميوم">
+  </a>
+  <h3>جلابا 2 قطع + طوق</h3>
+  <p>1000 درهم</p>
+  <button class="buy-btn" onclick="buyNow('تكشيطة بريميوم','1000 درهم','https://yourwebsite.com/img/takchita6.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="caftan">
+  <a href="images/qftan trz olhzam.jpeg" class="product-gallery" data-lightbox="product1">
+
+  <img src="images/qftan trz olhzam.jpeg" alt="جلابا أنيقة">
+  </a>
+  <h3>قفطان مطرز</h3>
+  <p>799 درهم</p>
+  <button class="buy-btn" onclick="buyNow('جلابا أنيقة','799 درهم','https://yourwebsite.com/img/jellaba7.jpg')">اشتري الآن</button>
+</div>
+
+<div class="product" data-category="caftan">
+ <a href="images/qftan blhzam.jpeg" class="product-gallery" data-lightbox="product1">
+  <img src="images/qftan blhzam.jpeg" alt="قفطان ديلوكس">
+ </a>
+  <h3>قفطان ديلوكس</h3>
+  <p>749 درهم</p>
+  <button class="buy-btn" onclick="buyNow('قفطان ديلوكس','749 درهم','https://yourwebsite.com/img/caftan7.jpg')">اشتري الآن</button>
+</div>
+
+
+
+
+
+<div class="product" data-category="jellaba">
+  <a href="images/jellaba2.jpg" class="product-gallery" data-lightbox="product1">
+  <img src="images/jellaba2.jpg" alt="جلابا مودرن">
+  </a>
+  <h3>جلابا مودرن</h3>
+  <p>849 درهم</p>
+</div>
+
+<div class="product" data-category="jellaba">
+  <img src="images/jellaba3.jpg" alt="جلابا أنيقة">
+  <h3>جلابا أنيقة</h3>
+  <p>899 درهم</p>
+</div>
+
+<div class="product" data-category="jellaba">
+  <img src="images/jellaba4.jpg" alt="جلابا بريميوم">
+  <h3>جلابا بريميوم</h3>
+  <p>949 درهم</p>
+</div>
+
+
+  <div class="product" data-category="jellaba">
+  <img src="images/jellaba5.jpg" alt="جلابا ديلوكس">
+  <h3>جلابا ديلوكس</h3>
+  <p>699 درهم</p>
+</div>
+
+<!-- القفطان -->
+<div class="product" data-category="caftan">
+  <img src="images/caftan1.jpg" alt="قفطان أنيق">
+  <h3>قفطان أنيق</h3>
+  <p>599 درهم</p>
+</div>
+
+<div class="product" data-category="caftan">
+  <img src="images/caftan2.jpg" alt="قفطان رويال">
+  <h3>قفطان رويال</h3>
+  <p>799 درهم</p>
+</div>
+
+<div class="product" data-category="caftan">
+  <img src="images/caftan3.jpg" alt="قفطان فاخر">
+  <h3>قفطان فاخر</h3>
+  <p>699 درهم</p>
+</div>
+
+<div class="product" data-category="caftan">
+  <img src="images/caftan4.jpg" alt="قفطان كلاسيك">
+  <h3>قفطان كلاسيك</h3>
+  <p>599 درهم</p>
+</div>
+
+<div class="product" data-category="caftan">
+  <img src="images/caftan5.jpg" alt="قفطان بريميوم">
+  <h3>قفطان بريميوم</h3>
+  <p>899 درهم</p>
+</div>
+
+<!-- التكشيطة -->
+<div class="product" data-category="takchita">
+  <img src="images/takchita1.jpg" alt="تكشيطة رويال">
+  <h3>تكشيطة رويال</h3>
+  <p>999 درهم</p>
+</div>
+
+<div class="product" data-category="takchita">
+  <img src="images/takchita2.jpg" alt="تكشيطة ديلوكس">
+  <h3>تكشيطة ديلوكس</h3>
+  <p>899 درهم</p>
+</div>
+
+<div class="product" data-category="takchita">
+  <img src="images/takchita3.jpg" alt="تكشيطة أنيقة">
+  <h3>تكشيطة أنيقة</h3>
+  <p>799 درهم</p>
+</div>
+
+<div class="product" data-category="takchita">
+  <img src="images/qftan_trz_olhzam-removebg-preview.png" alt="تكشيطة بريميوم">
+  <h3>تكشيطة بريميوم</h3>
+  <p>1099 درهم</p>
+</div>
+
+<div class="product" data-category="jellaba">
+  <img src="images/télécharger.png" alt="تكشيطة دايموند">
+  <h3>تكشيطة دايموند</h3>
+  <p>1199 درهم</p>
+</div>
+
+</section>
+
+<!-- تذييل الصفحة -->
+<footer>
+  <div class="about-content">
+    <div class="text">
+      <h2>قصتنا</h2>
+      <p>وُلِدت Loreve من حلم بسيط… حلم يجمع بين الأناقة، التراث، والرغبة في تقديم شيء مختلف للناس.
+منذ البداية، كان هدفنا هو أن نُعيد إحياء جمال الجلابات، القفاطين، والتكشيطات المغربية بطريقة عصرية، مع الحفاظ على اللمسة التقليدية التي نعتزّ بها.
+
+بدأ كل شيء بخطوة صغيرة… فكرة، ثم تصميم، ثم أول قطعة تم خياطتها بشغف كبير. ومع كل يوم، ومع كل زبون يثق بنا، يكبر هذا الحلم ويصبح أقوى.
+
+نحن نؤمن أن الأناقة ليست مجرد ملابس… بل إحساس، هوية، وقصة تعكس من نكون. لذلك، كل قطعة في Loreve تُصنع بعناية، وبحب كبير للتفاصيل، وباحترام كامل للثقافة المغربية التي نفتخر بها.
+
+هذه ليست مجرد علامة تجارية…
+إنها رحلة، شغف، وبداية شيء أكبر قادم.</p>
+    </div>
+
+    <!-- روابط وسائل التواصل الاجتماعي -->
+    <div class="social-links">
+      <a href="https://www.instagram.com/loreve.Store" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="إنستغرام">
+      </a>
+      <a href="https://wa.me/212660571862" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="واتساب">
+      </a>
+    </div>
+  </div>
+
+  <p>© 2025 متجر لوريف. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+    function filterProducts(category) {
+      const products = document.querySelectorAll('.shop-grid .product');
+      products.forEach(product => {
+        if(category === 'all' || product.dataset.category === category){
+          product.style.display = 'block';
+        } else {
+          product.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
